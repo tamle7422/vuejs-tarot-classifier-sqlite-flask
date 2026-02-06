@@ -12,6 +12,7 @@ Frontend built with **Vue 3 + Vite**, backend built with **Flask**, model traine
   - Navigation links between pages.
 
 ## Project Structure
+```text
 - tarot-classifier/ 
   ├─ backend/ │ 
     ├─ app.py # Flask API │ 
@@ -35,6 +36,7 @@ Frontend built with **Vue 3 + Vite**, backend built with **Flask**, model traine
         │ └─ History.vue 
 
 - └─ README.md
+```
 
 ## Backend Setup
 ### Prerequisites
@@ -42,8 +44,7 @@ Frontend built with **Vue 3 + Vite**, backend built with **Flask**, model traine
 - pip
 
 ### Steps
-bash
-```
+```bash
 cd backend
 python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\Activate.ps1
@@ -53,8 +54,7 @@ python app.py               # starts Flask server at http://127.0.0.1:5000
 ```
 
 ### Frontend Setup
-bash
-```
+```bash
 cd frontend
 npm install
 npm run dev
